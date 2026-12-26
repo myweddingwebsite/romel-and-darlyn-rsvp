@@ -763,9 +763,59 @@
         radial-gradient(ellipse 60% 45% at 90% 25%, rgba(201,133,147,0.22) 0%, transparent 65%),
         radial-gradient(ellipse 60% 50% at 10% 90%, rgba(142,79,120,0.12) 0%, transparent 65%),
         linear-gradient(180deg, #F6EAE9 0%, #ECD8D9 100%) !important; }
-    .tagline-band { background-color: #A8606F !important; background-image: none !important; }
-    .card .tagline-band, .card .tagline-band * { color: #FFF7F5 !important; }
-    .deadline-band { background-color: #5A0F1A !important; background-image: none !important; }
+
+    /* ---- Burgundy card body · ivory text · blush accents ---- */
+    .card { background: linear-gradient(180deg, #651420 0%, #5A0F1A 55%, #4E0C16 100%) !important; }
+    .card-f2 { background: #F3E6CC !important; }
+    .card-ib1 { border-color: rgba(240,201,207,0.55) !important; }
+    .card-ib2 { border-color: rgba(240,201,207,0.22) !important; }
+    .card, .card *:not(input) { color: #FBF3E6 !important; }
+    .card .header-eyebrow, .card .header-eyebrow *, .card .field-label, .card .guest-num { color: #F0C9CF !important; }
+    .card .header-subtitle { color: #F1DCDD !important; }
+    .card .couple-amp { color: #F0C9CF !important; }
+    .couple-name { -webkit-text-fill-color: #FFF6E8 !important; color: #FFF6E8 !important; }
+    .card .wedding-date, .card .header-title { color: #FBF3E6 !important; }
+    .names-rule-line-l { background: linear-gradient(90deg, transparent, #F0C9CF) !important; }
+    .names-rule-line-r { background: linear-gradient(90deg, #F0C9CF, transparent) !important; }
+    .names-rule-dot { background: #F0C9CF !important; }
+    .card .names-rule-flower { color: #F0C9CF !important; }
+    .field-input { color: #FFF6E8 !important; -webkit-text-fill-color: #FFF6E8 !important; border-bottom-color: rgba(251,243,230,0.5) !important; }
+    .field-input:focus { border-bottom-color: #F0C9CF !important; }
+    .field-input::placeholder { color: rgba(251,243,230,0.6) !important; -webkit-text-fill-color: rgba(251,243,230,0.6) !important; }
+    .field-input:disabled { -webkit-text-fill-color: #FFF6E8 !important; }
+    .guest-field-row.not-attending .field-input { -webkit-text-fill-color: rgba(251,243,230,0.42) !important; }
+    .status-bar.ready .status-dot { background: rgba(251,243,230,0.5) !important; }
+    .card .status-bar.found, .card .status-bar.found * { color: #D4EBBE !important; }
+    .status-bar.found .status-dot { background: #D4EBBE !important; }
+    .card .status-bar.not-found, .card .status-bar.not-found *, .card .status-bar.duplicate, .card .status-bar.duplicate *,
+    .card .status-bar.suggest, .card .status-bar.suggest * { color: #F6D3A6 !important; }
+    .status-bar.not-found .status-dot, .status-bar.duplicate .status-dot, .status-bar.suggest .status-dot { background: #F6D3A6 !important; }
+    .card .suggest-btn, .card .suggest-btn * { color: #4A1A22 !important; }
+    .card .suggest-btn .suggest-go { color: #7A2232 !important; }
+    .seat-panel { background: #5A1620 !important; border-top: 1px solid rgba(240,201,207,0.45) !important; border-bottom: 1px solid rgba(240,201,207,0.45) !important; }
+    .card .seat-number { color: #F7DDE1 !important; }
+    .note-section { background: #FBF6EC !important; border: 1px solid #D9A5AE !important; }
+    .card .note-section, .card .note-section * { color: #4A1A22 !important; }
+    .card .note-section strong, .card .plus-one-note strong, .card .note-section .sign-off { color: #6B1E2A !important; }
+    .card .note-section .note-rule-line { background: linear-gradient(90deg, transparent, #D9A5AE, transparent) !important; }
+    .card .note-section .note-rule-dot { background: #D9A5AE !important; }
+    .toggle-track { border-color: rgba(240,201,207,0.6) !important; background: #FBF6EC !important; }
+    .toggle-thumb { background: #F0C9CF !important; }
+    .attend-toggle input:checked + .toggle-track { background: #D9A5AE !important; border-color: #D9A5AE !important; }
+    .attend-toggle input:checked + .toggle-track .toggle-thumb { background: #FFF6E8 !important; }
+    .card .attend-toggle input:checked ~ .toggle-label { color: #F7DDE1 !important; }
+    .btn-submit { background: linear-gradient(135deg, #F0C9CF, #C98593) !important; border: 1px solid #D9A5AE !important; box-shadow: 0 6px 18px rgba(30,6,10,0.35) !important; }
+    .card .btn-submit, .card .btn-submit * { color: #3A0F17 !important; }
+    .btn-submit:hover:not(:disabled) { background: #F0C9CF !important; }
+    .card .btn-spinner { border-color: rgba(58,15,23,0.3) !important; border-top-color: #3A0F17 !important; }
+    .tagline-band { background-color: #F2D3D6 !important; background-image: none !important;
+                    border-top: 1px solid #FBEDEE !important; border-bottom: 1px solid #FBEDEE !important; }
+    .card .tagline-band * { color: #3A0F17 !important; }
+    .card .tagline-band .tagline-rule-line { background: rgba(58,15,23,0.45) !important; }
+    .card .tagline-band .tagline-rule-dot { background: #6B1E2A !important; }
+    .deadline-band { background-color: #3A0F17 !important; background-image: none !important;
+                     border-top: 1px solid #D9A5AE !important; border-bottom: 1px solid #D9A5AE !important; }
+    .card .deadline-band * { color: #FFF6E8 !important; }
     .card .deadline-band .deadline-label { color: #F0C9CF !important; }
 
     /* ================================================================
