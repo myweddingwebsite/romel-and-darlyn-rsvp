@@ -884,6 +884,13 @@
       .tm-header { padding: 28px 18px 16px; } .tm-body { padding: 22px 18px 26px; }
       .tm-names { font-size: 36px; } .summary-card { padding: 6px 14px; }
     }
+
+    /* ceremony time, church & venue under the date */
+    .event-details { margin: 14px auto 10px; text-align: center; }
+    .event-row { margin: 0 0 9px; }
+    .event-row:last-child { margin-bottom: 0; }
+    .card .event-label { display: block; font-family: 'Cinzel', serif; font-size: 10px; font-weight: 600; letter-spacing: 0.32em; text-transform: uppercase; color: #F0C9CF !important; margin-bottom: 2px; }
+    .card .event-value { display: block; font-family: 'Cormorant Garamond', serif; font-size: clamp(15px, 3.8vw, 18px); font-weight: 500; line-height: 1.35; color: #FBF3E6 !important; }
   </style>
 </head>
 <body>
@@ -907,6 +914,11 @@
         <span class="couple-amp reveal d3">&amp;</span>
         <span class="couple-name reveal d4">Darlyn</span>
         <p class="wedding-date reveal d5">February 6, 2027</p>
+        <div class="event-details reveal d5">
+          <div class="event-row"><span class="event-label">Ceremony</span><span class="event-value">1:00 PM</span></div>
+          <div class="event-row"><span class="event-label">Church</span><span class="event-value">San Diego de Alcala Parish &ndash; Valenzuela</span></div>
+          <div class="event-row"><span class="event-label">Venue</span><span class="event-value">Casa de Polo Valenzuela</span></div>
+        </div>
         <p class="rd-quote reveal d5">&ldquo;A promise made before God. A commitment for a lifetime&rdquo;</p>
         <div class="names-rule reveal d5">
           <div class="names-rule-line-l"></div>
